@@ -1,0 +1,6 @@
+A abstração consiste em mostrar apenas as partes essenciais de um objeto,
+ocultando detalhes que não são necessários para o uso.
+O encapsulamento tem como objetivo proteger os dados de uma classe, permitindo
+o acesso e a modificação apenas por meio de métodos específicos.
+Já a modularidade busca dividir o sistema em partes menores e independentes,
+facilitando o desenvolvimento, a manutenção e a compreensão do código.
